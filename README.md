@@ -8,10 +8,6 @@
 
 <br>
 
-[![Get the workshop](https://img.shields.io/badge/🚀_GET_THE_FULL_WORKSHOP-$25_(was_$85)-FF9900?style=for-the-badge&labelColor=232F3E)](https://codeaiflow.cloud/agents)
-
-<br>
-
 ![Python](https://img.shields.io/badge/Python-3.12+-3776AB?style=flat-square&logo=python&logoColor=white)
 ![AWS Bedrock](https://img.shields.io/badge/AWS-Bedrock-FF9900?style=flat-square&logo=icloud&logoColor=white)
 ![MCP](https://img.shields.io/badge/MCP-Server-6E56CF?style=flat-square)
@@ -22,15 +18,15 @@
 
 </div>
 
----
+--- 
 
 ## 📣 Follow along
 
 <div align="center">
 
-<a href="https://www.youtube.com/@Code_AI_Lab"><img src="https://img.shields.io/badge/YouTube-Code_AI_Lab-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"></a>
+<a href="https://www.youtube.com/@CodeAiFlow/videos"><img src="https://img.shields.io/badge/YouTube-CodeAiFlow-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"></a>
 &nbsp;
-<a href="https://builder.aws.com/profile?tab=articles"><img src="https://img.shields.io/badge/AWS_Builder-Articles-FF9900?style=for-the-badge&logoColor=white&labelColor=232F3E" alt="AWS Builder Center"></a>
+<a href="https://builder.aws.com/community/@codeaiflow?tab=articles"><img src="https://img.shields.io/badge/AWS_Builder-Articles-FF9900?style=for-the-badge&logoColor=white&labelColor=232F3E" alt="AWS Builder Center"></a>
 &nbsp;
 <a href="https://dev.to/helga_code"><img src="https://img.shields.io/badge/DEV.to-helga__code-0A0A0A?style=for-the-badge&logo=devdotto&logoColor=white" alt="DEV Community"></a>
 
@@ -46,11 +42,10 @@ This repository is the **complete source code** behind the paid workshop **"Buil
 
 It is not a toy demo. It's a customer support agent that **does real work** in a store: looks up live order status, checks stock, searches products, answers policy questions, and opens return requests that wait for human approval. It plugs into any shop through a single connector contract.
 
-[![Watch Playlist](https://img.youtube.com/vi/WNfaRno07Ho/maxresdefault.jpg)](https://youtu.be/WNfaRno07Ho)
+## 🎬 YouTube 
+[![Watch Playlist](https://i.ytimg.com/vi/Owq6ZQdL6EU/maxresdefault.jpg)](https://youtu.be/Owq6ZQdL6EU)
 
-▶️ [What we will be working on](https://youtu.be/WNfaRno07Ho)
-
-
+▶️ [Watch the full playlist on YouTube](https://youtu.be/Owq6ZQdL6EU)
 
 | | |
 |---|---|
@@ -103,9 +98,6 @@ The code here is the finished result. The workshop shows **how to build it, why 
 | Free Tier friendly: live testing under $0.50 |
 
 <br>
-
-[![Join the workshop](https://img.shields.io/badge/🚀_JOIN_THE_WORKSHOP-$25_one--time_payment-FF9900?style=for-the-badge&labelColor=232F3E)](https://codeaiflow.cloud/agents)
-
 
 </div>
 
