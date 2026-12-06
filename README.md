@@ -45,7 +45,7 @@ It is not a toy demo. It's a customer support agent that **does real work** in a
 ## 🎬 YouTube 
 [![Watch Playlist](https://i.ytimg.com/vi/Owq6ZQdL6EU/maxresdefault.jpg)](https://youtu.be/Owq6ZQdL6EU)
 
-▶️ [Watch the full playlist on YouTube](https://youtu.be/Owq6ZQdL6EU)
+▶️ [Watch the full course](https://youtu.be/Owq6ZQdL6EU)
 
 | | |
 |---|---|
